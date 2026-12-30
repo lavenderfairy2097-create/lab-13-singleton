@@ -1,0 +1,14 @@
+C:\Users\WIN-10\source\repos\ObserverDP\ObserverDP\bin\Debug\net9.0\ObserverDP.exe
+C:\Users\WIN-10\source\repos\ObserverDP\ObserverDP\bin\Debug\net9.0\ObserverDP.deps.json
+C:\Users\WIN-10\source\repos\ObserverDP\ObserverDP\bin\Debug\net9.0\ObserverDP.runtimeconfig.json
+C:\Users\WIN-10\source\repos\ObserverDP\ObserverDP\bin\Debug\net9.0\ObserverDP.dll
+C:\Users\WIN-10\source\repos\ObserverDP\ObserverDP\bin\Debug\net9.0\ObserverDP.pdb
+C:\Users\WIN-10\source\repos\ObserverDP\ObserverDP\obj\Debug\net9.0\ObserverDP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\WIN-10\source\repos\ObserverDP\ObserverDP\obj\Debug\net9.0\ObserverDP.AssemblyInfoInputs.cache
+C:\Users\WIN-10\source\repos\ObserverDP\ObserverDP\obj\Debug\net9.0\ObserverDP.AssemblyInfo.cs
+C:\Users\WIN-10\source\repos\ObserverDP\ObserverDP\obj\Debug\net9.0\ObserverDP.csproj.CoreCompileInputs.cache
+C:\Users\WIN-10\source\repos\ObserverDP\ObserverDP\obj\Debug\net9.0\ObserverDP.dll
+C:\Users\WIN-10\source\repos\ObserverDP\ObserverDP\obj\Debug\net9.0\refint\ObserverDP.dll
+C:\Users\WIN-10\source\repos\ObserverDP\ObserverDP\obj\Debug\net9.0\ObserverDP.pdb
+C:\Users\WIN-10\source\repos\ObserverDP\ObserverDP\obj\Debug\net9.0\ObserverDP.genruntimeconfig.cache
+C:\Users\WIN-10\source\repos\ObserverDP\ObserverDP\obj\Debug\net9.0\ref\ObserverDP.dll
